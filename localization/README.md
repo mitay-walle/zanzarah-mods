@@ -5,3 +5,9 @@ Choose English, Ukrainian, Russian, French, German, Spanish, Italian, Dutch, Bra
 Russian and Ukrainian fonts are included. UI Upscale is optional. Modding Foundation enables localized cutscene audio and subtitles.
 
 [GitHub](https://github.com/mitay-walle/zanzarah-mods/releases/tag/localization-v2.0.0) · [Nexus Mods](https://www.nexusmods.com/zanzarahthehiddenportal/mods/9)
+
+## Translation drafts
+
+[Translation files](translations/) contain the first 93 of 2,083 entries per locale, covering menus, controls and combat labels. These work-in-progress JSON files use the English catalog keys. The installer does not offer these eight languages yet.
+
+Traditional Chinese, Japanese, Polish, Czech, Turkish, Thai, Hindi and Latin American Spanish were translated directly from English by OpenAI Codex. The source files omit pending strings. Please review the proposed translations on the [community forum](https://localization-forum.vercel.app/#/g/zanzarah).
