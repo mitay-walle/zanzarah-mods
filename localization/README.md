@@ -8,6 +8,17 @@ Russian and Ukrainian fonts are included. UI Upscale is optional. Modding Founda
 
 ## Translation drafts
 
-[Translation files](translations/) contain 223 of 2,083 entries per locale, covering menus, controls, items, combat effects and dialogue samples from Endeva. These work-in-progress JSON files use the English catalog keys. The installer does not offer these eight languages yet.
+[Translation files](translations/) use the English catalog keys. The installer does not offer these eight languages yet. The counts include proper names and technical labels that match the original.
 
-Traditional Chinese, Japanese, Polish, Czech, Turkish, Thai, Hindi and Latin American Spanish were translated directly from English by OpenAI Codex. The source files omit pending strings. Please review the proposed translations on the [community forum](https://localization-forum.vercel.app/#/g/zanzarah).
+| Locale | Interface and descriptions / 943 | Dialogue / 1,140 | Total / 2,083 |
+| --- | ---: | ---: | ---: |
+| cs | 463 | 9 | 472 |
+| es-419 | 728 | 11 | 739 |
+| hi | 570 | 10 | 580 |
+| ja | 943 | 7 | 950 |
+| pl | 943 | 11 | 954 |
+| th | 943 | 11 | 954 |
+| tr | 943 | 11 | 954 |
+| zh-Hant | 767 | 7 | 774 |
+
+OpenAI Codex translated these entries directly from English. Pending entries are omitted. Review the proposed translations on the [community forum](https://localization-forum.vercel.app/#/g/zanzarah).
