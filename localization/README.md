@@ -15,10 +15,10 @@ Russian and Ukrainian fonts are included. UI Upscale is optional. Modding Founda
 | cs | 943 | 1140 | 2083 |
 | es-419 | 943 | 1140 | 2083 |
 | hi | 943 | 1140 | 2083 |
-| ja | 943 | 187 | 1130 |
-| pl | 943 | 160 | 1103 |
-| th | 943 | 78 | 1021 |
-| tr | 943 | 215 | 1158 |
+| ja | 943 | 287 | 1230 |
+| pl | 943 | 200 | 1143 |
+| th | 943 | 170 | 1113 |
+| tr | 943 | 373 | 1316 |
 | zh-Hant | 943 | 1140 | 2083 |
 
 OpenAI Codex translated these entries directly from English. Pending entries are omitted. Review the proposed translations on the [community forum](https://localization-forum.vercel.app/#/g/zanzarah).
