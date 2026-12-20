@@ -15,9 +15,9 @@ Russian and Ukrainian fonts are included. UI Upscale is optional. Modding Founda
 | cs | 943 | 1140 | 2083 |
 | es-419 | 943 | 1140 | 2083 |
 | hi | 943 | 1140 | 2083 |
-| ja | 943 | 287 | 1230 |
-| pl | 943 | 200 | 1143 |
-| th | 943 | 170 | 1113 |
+| ja | 943 | 1140 | 2083 |
+| pl | 943 | 1140 | 2083 |
+| th | 943 | 1140 | 2083 |
 | tr | 943 | 373 | 1316 |
 | zh-Hant | 943 | 1140 | 2083 |
 
