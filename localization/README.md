@@ -12,13 +12,13 @@ Russian and Ukrainian fonts are included. UI Upscale is optional. Modding Founda
 
 | Locale | Interface and descriptions / 943 | Dialogue / 1,140 | Total / 2,083 |
 | --- | ---: | ---: | ---: |
-| cs | 943 | 49 | 992 |
-| es-419 | 943 | 126 | 1069 |
-| hi | 943 | 11 | 954 |
+| cs | 943 | 249 | 1192 |
+| es-419 | 943 | 413 | 1356 |
+| hi | 943 | 258 | 1201 |
 | ja | 943 | 7 | 950 |
 | pl | 943 | 11 | 954 |
 | th | 943 | 11 | 954 |
 | tr | 943 | 11 | 954 |
-| zh-Hant | 943 | 7 | 950 |
+| zh-Hant | 943 | 315 | 1258 |
 
 OpenAI Codex translated these entries directly from English. Pending entries are omitted. Review the proposed translations on the [community forum](https://localization-forum.vercel.app/#/g/zanzarah).
